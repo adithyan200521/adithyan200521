@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Adithyan MS 👋
 
-<!--
-**adithyan200521/adithyan200521** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical web projects with **HTML, CSS, and JavaScript**, and share them here.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Pocket Ledger](https://github.com/adithyan200521/pocket-ledger)
+A simple browser-based expense tracker for recording and reviewing everyday spending.
+
+## Tools I use
+
+<p>
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" />
+</p>
+
+Thanks for stopping by. 👋
